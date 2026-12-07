@@ -50,6 +50,16 @@ handles anything technical.
 - A new team member is a new `team-card` block in `team.html`, copied from an existing one.
 - `brand-guide.html` and `site-tutorial.html` are internal, password-protected pages. Their
   content is encrypted in `assets/brand/*.enc` and cannot be edited here.
+- `newsletter/<month>/index.html` (for example `newsletter/2026-12/`) is one issue of Caring
+  Connection News. These pages are written by the Team site when an issue goes out, built from
+  `newsletter.html`, so do not edit their articles here (edit the issue on the Team site). Like
+  `404.html`, their links start with `/`; a header or footer change applies to them too.
+  `newsletter.html` has `NEWSLETTER:...` comment markers: keep them exactly where they are. The
+  parts between CURRENT and ARCHIVE markers are rewritten by the Team site each month.
+  The older issues (2009 to November 2026) were brought over from caringconnectionnews.com
+  once; `newsletter/archive.json` lists them and the Team site keeps them in the list. To give
+  all of those pages a new header or footer, ask Clay to re-run the Team site's
+  `tools/ccn-archive.mjs` rather than editing 196 files by hand.
 - `404.html` is shown for any address that does not exist, at any depth, so every link and
   file path in it starts with `/` (`/about.html`, `/assets/...`). Keep the leading slash
   when copying a menu or footer change into it.

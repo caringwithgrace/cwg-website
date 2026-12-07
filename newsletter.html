@@ -58,11 +58,9 @@
     <li><a href="contact.html" class="nav-cta">Contact Us</a></li>
   </ul>
 </header>
-
-<!-- The newsletter itself is built and hosted by Elderpages Online at
-     caringconnectionnews.com; color/font changes go through them. Per Melissa's
-     Newsletter tab (Sept 2026): no changes to that site at this time. This page
-     is our on-site front door to it. -->
+<!-- NEWSLETTER:PAGE:START · The Team site (team.caringwithgrace.com) builds each issue's page,
+     newsletter/<month>/index.html, from this file: everything above this line and below
+     NEWSLETTER:PAGE:END is reused as that page's head, header and footer. Keep both markers. -->
 
 <div class="page-intro">
   <span class="section-eyebrow">Stay Connected</span>
@@ -70,19 +68,342 @@
   <p>Our newsletter for families navigating aging: practical guidance, community resources, and news from the Caring with Grace team.</p>
 </div>
 
-<section>
-  <div class="section-inner" style="max-width: 820px; text-align: center;">
+<!-- NEWSLETTER:SIGNUP:START · the sign-up box, also shown on every issue page -->
+<!-- Sign-up box. Posts to the Team site's sign-up address (double opt-in: the person gets a
+     confirmation email from newsletter@caringwithgrace.com and lands on a short "check your
+     inbox" page). Plumbing is Clay's: cwg/team/SUBSCRIBE.md. Not class "contact-form" on
+     purpose: main.js would hijack it for the contact Worker. -->
+<section id="signup">
+  <div class="section-inner" style="max-width: 640px; text-align: center;">
     <div class="section-divider"></div>
-    <span class="section-eyebrow">What's Inside</span>
-    <h2 style="margin-bottom: 18px;">Guidance worth reading, every issue</h2>
-    <p style="color: var(--text-light); margin-bottom: 34px;">Each edition of Caring Connection News brings timely articles on caregiving, health and wellness, planning ahead, and life in the North Texas community, written for the families we serve.</p>
-    <div class="carousel-ctas" style="justify-content: center;">
-      <a href="https://caringconnectionnews.com" target="_blank" rel="noopener" class="btn btn-primary">Read the Current Issue &nearr;</a>
-      <a href="https://caringconnectionnews.com/newsletter-past-issues/" target="_blank" rel="noopener" class="btn btn-ghost" style="color: var(--primary); border-color: rgba(94,45,94,0.45);">Browse Past Issues &nearr;</a>
-    </div>
-    <p style="color: var(--text-light); font-size: 0.85rem; margin-top: 22px;">Caring Connection News opens on its own site, caringconnectionnews.com.</p>
+    <span class="section-eyebrow">Get It In Your Inbox</span>
+    <h2 style="margin-bottom: 12px;">Sign up for Caring Connection News</h2>
+    <p style="color: var(--text-light); margin-bottom: 26px;">Once a month, practical guidance for families looking after an older loved one. Unsubscribe any time.</p>
+    <form class="signup-form" action="https://team.caringwithgrace.com/api/subscribe" method="post" style="margin: 0 auto; background: #fff; border-radius: 16px; padding: 36px; display: flex; flex-direction: column; gap: 20px; text-align: left;">
+      <div class="hp-field" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+      <input type="hidden" name="source" value="website">
+      <div class="form-row">
+        <div class="form-group"><label for="nl-fn">First Name *</label><input id="nl-fn" name="first_name" type="text" maxlength="80" required autocomplete="given-name"></div>
+        <div class="form-group"><label for="nl-em">Email *</label><input id="nl-em" name="email" type="email" maxlength="254" required autocomplete="email"></div>
+      </div>
+      <button type="submit" class="btn btn-primary" style="align-self: center;">Subscribe</button>
+      <p class="form-privacy">We send a confirmation email first. Your address is used for the newsletter and nothing else.</p>
+    </form>
   </div>
 </section>
+<!-- NEWSLETTER:SIGNUP:END -->
+
+
+<!-- NEWSLETTER:CURRENT:START · the current issue: replaced by the Team site each time an issue goes out -->
+<section id="current-issue">
+  <div class="section-inner" style="max-width: 820px; text-align: center;">
+    <div class="section-divider"></div>
+    <span class="section-eyebrow">The Current Issue · November 2026</span>
+    <h2 style="margin-bottom: 18px;">Caring Connection News · November 2026</h2>
+    <p style="color: var(--text-light); margin-bottom: 26px;">Happy National Family Caregivers Month! Wherever you are on your caregiving journey, you deserve recognition and appreciation for the work you do. If you’re just starting to notice changes in a family member and are wondering whether to be concerned, our first article this month is for you. If you’ve been a family care…</p>
+    <ul style="list-style: none; padding: 0; margin: 0 0 30px; display: grid; gap: 10px;"><li><a href="/newsletter/2026-11/#article-1" style="color: var(--primary); font-weight: 600;">Signs your relative may need help</a></li><li><a href="/newsletter/2026-11/#article-2" style="color: var(--primary); font-weight: 600;">Making a holiday &quot;to-don&#39;t&quot; list</a></li><li><a href="/newsletter/2026-11/#article-3" style="color: var(--primary); font-weight: 600;">Maybe it&#39;s not just the winter blues</a></li></ul>
+    <a href="/newsletter/2026-11/" class="btn btn-primary">Read the Issue</a>
+  </div>
+</section>
+<!-- NEWSLETTER:CURRENT:END -->
+
+<!-- NEWSLETTER:ARCHIVE:START · the list of issues: replaced by the Team site -->
+<section id="past-issues">
+  <div class="section-inner" style="max-width: 820px;">
+    <div class="section-divider"></div>
+    <span class="section-eyebrow" style="display:block; text-align:center;">Past Issues</span>
+    <details open style="border-top: 1px solid rgba(30,42,68,.12); padding: 12px 0;">
+      <summary style="cursor: pointer; font-weight: 700; font-size: 1.1rem;">2026 <span style="color: var(--text-light); font-weight: 400; font-size: 0.9rem;">· 11 issues</span></summary>
+    <ul style="list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px;">
+      <li><a href="/newsletter/2026-11/" style="color: var(--primary); font-weight: 600;">November 2026</a> · Signs your relative may need help · Making a holiday &quot;to-don&#39;t&quot; list · Maybe it&#39;s not just the winter blues</li>
+      <li><a href="/newsletter/2026-10/" style="color: var(--primary); font-weight: 600;">October 2026</a> · Does my relative have &quot;capacity&quot;? · Making your home safe for older guests · Alternatives to traditional burials</li>
+      <li><a href="/newsletter/2026-09/" style="color: var(--primary); font-weight: 600;">September 2026</a> · Reversible or pseudodementia · Visiting the doctor after a fall · Honoring a loved one who has died</li>
+      <li><a href="/newsletter/2026-08/" style="color: var(--primary); font-weight: 600;">August 2026</a> · Options for taking a break from caregiving · When reasoning becomes a concern · Who needs a pacemaker?</li>
+      <li><a href="/newsletter/2026-07/" style="color: var(--primary); font-weight: 600;">July 2026</a> · &quot;Promise you won&#39;t …&quot; · Preventing aspiration pneumonia · Getting them ready to fly?</li>
+      <li><a href="/newsletter/2026-06/" style="color: var(--primary); font-weight: 600;">June 2026</a> · What is &quot;sundowning&quot;? · Father&#39;s Day without Dad · Completing an advance directive</li>
+      <li><a href="/newsletter/2026-05/" style="color: var(--primary); font-weight: 600;">May 2026</a> · Preparing for in-home care · Solutions to hearing loss · Watching for financial abuse</li>
+      <li><a href="/newsletter/2026-04/" style="color: var(--primary); font-weight: 600;">April 2026</a> · Preventing caregiver burnout · Helping a loved one pay bills · Do you know their wishes?</li>
+      <li><a href="/newsletter/2026-03/" style="color: var(--primary); font-weight: 600;">March 2026</a> · When you&#39;re a male caregiver, it&#39;s different · Managing a loved one&#39;s digital life · Help with choosing a hospital</li>
+      <li><a href="/newsletter/2026-02/" style="color: var(--primary); font-weight: 600;">February 2026</a> · Dementia and long-distance caregiving: Staying connected · Protecting your relationship while caregiving · What is bradycardia?</li>
+      <li><a href="/newsletter/2026-01/" style="color: var(--primary); font-weight: 600;">January 2026</a> · Creating an Emergency Room &quot;go bag&quot; · The brain-healthy plate · Getting support from spiritual beliefs</li>
+    </ul>
+    </details>
+    <details style="border-top: 1px solid rgba(30,42,68,.12); padding: 12px 0;">
+      <summary style="cursor: pointer; font-weight: 700; font-size: 1.1rem;">2025 <span style="color: var(--text-light); font-weight: 400; font-size: 0.9rem;">· 12 issues</span></summary>
+    <ul style="list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px;">
+      <li><a href="/newsletter/2025-12/" style="color: var(--primary); font-weight: 600;">December 2025</a> · Balancing caregiving and work · Caring for feet · Sage advice from elders</li>
+      <li><a href="/newsletter/2025-11/" style="color: var(--primary); font-weight: 600;">November 2025</a> · Dementia and long-distance caregiving: Building a team · Anemia in older adults · What is hospice?</li>
+      <li><a href="/newsletter/2025-10/" style="color: var(--primary); font-weight: 600;">October 2025</a> · Digital assistants and older adults · Time to switch Part D plans? · Honoring a veteran&#39;s story with an audio memoir</li>
+      <li><a href="/newsletter/2025-09/" style="color: var(--primary); font-weight: 600;">September 2025</a> · Finding time to grandparent · Packing a &quot;go bag&quot; · Reducing the risk of falls</li>
+      <li><a href="/newsletter/2025-08/" style="color: var(--primary); font-weight: 600;">August 2025</a> · The long goodbye of anticipatory grief · What is shingles? · The powers and limits of HIPAA</li>
+      <li><a href="/newsletter/2025-07/" style="color: var(--primary); font-weight: 600;">July 2025</a> · What is an enrichment program? · Medicare help at home · Living with essential tremor</li>
+      <li><a href="/newsletter/2025-06/" style="color: var(--primary); font-weight: 600;">June 2025</a> · Helping a parent navigate widowhood · Preparing for cataract surgery · What is a prepaid debit card?</li>
+      <li><a href="/newsletter/2025-05/" style="color: var(--primary); font-weight: 600;">May 2025</a> · Planning a celebration of life · What is &quot;prediabetes&quot;? · Choosing a nursing home</li>
+      <li><a href="/newsletter/2025-04/" style="color: var(--primary); font-weight: 600;">April 2025</a> · Stress relief: only a breath away · What is the Platinum Rule? · Essential tremor: the basics</li>
+      <li><a href="/newsletter/2025-03/" style="color: var(--primary); font-weight: 600;">March 2025</a> · Who covers you in an emergency? · Navigating frustration as a caregiver · Could it be a misdiagnosis?</li>
+      <li><a href="/newsletter/2025-02/" style="color: var(--primary); font-weight: 600;">February 2025</a> · Heart attack warning signs · Engaging activities for dementia · Fire escape planning for older adults</li>
+      <li><a href="/newsletter/2025-01/" style="color: var(--primary); font-weight: 600;">January 2025</a> · Creating a dementia-friendly home · Grief about pet loss · Minimizing the financial impact of caregiving</li>
+    </ul>
+    </details>
+    <details style="border-top: 1px solid rgba(30,42,68,.12); padding: 12px 0;">
+      <summary style="cursor: pointer; font-weight: 700; font-size: 1.1rem;">2024 <span style="color: var(--text-light); font-weight: 400; font-size: 0.9rem;">· 12 issues</span></summary>
+    <ul style="list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px;">
+      <li><a href="/newsletter/2024-12/" style="color: var(--primary); font-weight: 600;">December 2024</a> · Does standing up cause dizziness? · Five strategies for emotional health · Creating a safe mail system</li>
+      <li><a href="/newsletter/2024-11/" style="color: var(--primary); font-weight: 600;">November 2024</a> · Touch as a lifeline for elders · Holiday dementia visits · Age-friendly car features</li>
+      <li><a href="/newsletter/2024-10/" style="color: var(--primary); font-weight: 600;">October 2024</a> · Simplifying the holidays · What is &quot;observation status&quot;? · Handy gadgets for arthritis</li>
+      <li><a href="/newsletter/2024-09/" style="color: var(--primary); font-weight: 600;">September 2024</a> · Reducing and resolving chronic inflammation · Is assisted living a good fit? · Suicide and older adults</li>
+      <li><a href="/newsletter/2024-08/" style="color: var(--primary); font-weight: 600;">August 2024</a> · How to choose a rollator · Hope: It&#39;s not what you think · Money tips for low vision</li>
+      <li><a href="/newsletter/2024-07/" style="color: var(--primary); font-weight: 600;">July 2024</a> · Listening when a loved one is sad · &quot;Going home tomorrow?!&quot; · Signs of chronic inflammation</li>
+      <li><a href="/newsletter/2024-06/" style="color: var(--primary); font-weight: 600;">June 2024</a> · Is it hearing loss or dementia? · Negotiating skills · &quot;Tech support&quot; scam</li>
+      <li><a href="/newsletter/2024-05/" style="color: var(--primary); font-weight: 600;">May 2024</a> · Ride hailing for older adults · What is &quot;vascular dementia&quot;? · Sadness isn&#39;t all bad</li>
+      <li><a href="/newsletter/2024-04/" style="color: var(--primary); font-weight: 600;">April 2024</a> · Home visits are in! · What is &quot;inflammaging&quot;? · Adaptive clothing</li>
+      <li><a href="/newsletter/2024-03/" style="color: var(--primary); font-weight: 600;">March 2024</a> · Choosing a support group · Serving as a special needs trustee · Chronic kidney disease</li>
+      <li><a href="/newsletter/2024-02/" style="color: var(--primary); font-weight: 600;">February 2024</a> · Tech support for your relative(s) · Maybe it&#39;s not Alzheimer&#39;s · Dealing with disgust</li>
+      <li><a href="/newsletter/2024-01/" style="color: var(--primary); font-weight: 600;">January 2024</a> · Acting as a &quot;human guide&quot; · Early-onset dementia: Money issues · Making the most of regret</li>
+    </ul>
+    </details>
+    <details style="border-top: 1px solid rgba(30,42,68,.12); padding: 12px 0;">
+      <summary style="cursor: pointer; font-weight: 700; font-size: 1.1rem;">2023 <span style="color: var(--text-light); font-weight: 400; font-size: 0.9rem;">· 12 issues</span></summary>
+    <ul style="list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px;">
+      <li><a href="/newsletter/2023-12/" style="color: var(--primary); font-weight: 600;">December 2023</a> · Dementia: Navigating the airport · Choosing a &quot;senior tablet&quot; · Positive connections with staff</li>
+      <li><a href="/newsletter/2023-11/" style="color: var(--primary); font-weight: 600;">November 2023</a> · Information and support · Financial/legal aspects of caregiving · Pacing yourself</li>
+      <li><a href="/newsletter/2023-10/" style="color: var(--primary); font-weight: 600;">October 2023</a> · Physical therapy and pain relief · Curbing your perfectionism · Affordable funerals</li>
+      <li><a href="/newsletter/2023-09/" style="color: var(--primary); font-weight: 600;">September 2023</a> · Caring as a stepfamily · Senior move managers · Frontotemporal dementia (FTD)</li>
+      <li><a href="/newsletter/2023-08/" style="color: var(--primary); font-weight: 600;">August 2023</a> · How is your relative&#39;s &quot;social health&quot;? · Low-vision bathroom · Adjusting to memory care</li>
+      <li><a href="/newsletter/2023-07/" style="color: var(--primary); font-weight: 600;">July 2023</a> · Bringing the hospital home · What is &quot;healthy selfishness&quot;? · Dementia: Packing for a trip</li>
+      <li><a href="/newsletter/2023-06/" style="color: var(--primary); font-weight: 600;">June 2023</a> · Dementia: Is travel realistic? · Senior bullying and exclusion · Meaningful end of life conversations</li>
+      <li><a href="/newsletter/2023-05/" style="color: var(--primary); font-weight: 600;">May 2023</a> · Cancer screenings covered by Medicare · Moving to memory care · Tinnitus: Ringing in the ears</li>
+      <li><a href="/newsletter/2023-04/" style="color: var(--primary); font-weight: 600;">April 2023</a> · Do you strive for perfection? · Pillbox 2.0 · The care plan and meeting</li>
+      <li><a href="/newsletter/2023-03/" style="color: var(--primary); font-weight: 600;">March 2023</a> · Calling a family meeting · Early-onset Alzheimer&#39;s · Choosing a meal service</li>
+      <li><a href="/newsletter/2023-02/" style="color: var(--primary); font-weight: 600;">February 2023</a> · Home modifications for vision loss · Is it time for memory care? · If you are not the primary caregiver</li>
+      <li><a href="/newsletter/2023-01/" style="color: var(--primary); font-weight: 600;">January 2023</a> · Are you the primary caregiver? · The yearly &quot;Wellness Visit&quot; · Where are the paid caregivers?</li>
+    </ul>
+    </details>
+    <details style="border-top: 1px solid rgba(30,42,68,.12); padding: 12px 0;">
+      <summary style="cursor: pointer; font-weight: 700; font-size: 1.1rem;">2022 <span style="color: var(--text-light); font-weight: 400; font-size: 0.9rem;">· 12 issues</span></summary>
+    <ul style="list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px;">
+      <li><a href="/newsletter/2022-12/" style="color: var(--primary); font-weight: 600;">December 2022</a> · Healing torn relations · Dementia and small children · Dry eye syndrome</li>
+      <li><a href="/newsletter/2022-11/" style="color: var(--primary); font-weight: 600;">November 2022</a> · Honoring family caregivers · Suppose they don&#39;t get better ... · Not taking meds as directed?</li>
+      <li><a href="/newsletter/2022-10/" style="color: var(--primary); font-weight: 600;">October 2022</a> · October is National Crime Prevention Month · Putting anticipation to work for you · What is Lewy body dementia?</li>
+      <li><a href="/newsletter/2022-09/" style="color: var(--primary); font-weight: 600;">September 2022</a> · Caring with a stepparent · Could medicines be the culprit? · Who is who in skilled nursing facilities?</li>
+      <li><a href="/newsletter/2022-08/" style="color: var(--primary); font-weight: 600;">August 2022</a> · When grandpa has dementia: Teens and tweens · The doctor interview · Noncancer screening tests</li>
+      <li><a href="/newsletter/2022-07/" style="color: var(--primary); font-weight: 600;">July 2022</a> · Senior centers: Worth a fresh look · Combatting dehydration · Dementia and finances</li>
+      <li><a href="/newsletter/2022-06/" style="color: var(--primary); font-weight: 600;">June 2022</a> · Text message scamming: &quot;Smishing&quot; · Does brain training work? · Swollen legs and feet</li>
+      <li><a href="/newsletter/2022-05/" style="color: var(--primary); font-weight: 600;">May 2022</a> · Living with cancer as a chronic condition · When you envy others · Primary care providers</li>
+      <li><a href="/newsletter/2022-04/" style="color: var(--primary); font-weight: 600;">April 2022</a> · Cooking tips for the visually impaired · Organ donation · Poetry and dementia</li>
+      <li><a href="/newsletter/2022-03/" style="color: var(--primary); font-weight: 600;">March 2022</a> · Psychological first aid · Caregiving apps · &quot;Chemobrain&quot;</li>
+      <li><a href="/newsletter/2022-02/" style="color: var(--primary); font-weight: 600;">February 2022</a> · Signs of an online &quot;sweetheart scam&quot; · Protecting the house from Medicaid · Reducing the nausea of chemo</li>
+      <li><a href="/newsletter/2022-01/" style="color: var(--primary); font-weight: 600;">January 2022</a> · Friends? Who has time? · Need a new doctor? · When your relative is actively dying</li>
+    </ul>
+    </details>
+    <details style="border-top: 1px solid rgba(30,42,68,.12); padding: 12px 0;">
+      <summary style="cursor: pointer; font-weight: 700; font-size: 1.1rem;">2021 <span style="color: var(--text-light); font-weight: 400; font-size: 0.9rem;">· 12 issues</span></summary>
+    <ul style="list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px;">
+      <li><a href="/newsletter/2021-12/" style="color: var(--primary); font-weight: 600;">December 2021</a> · Private pay services for care at home · Hearing the TV better · Writing the last chapter</li>
+      <li><a href="/newsletter/2021-11/" style="color: var(--primary); font-weight: 600;">November 2021</a> · The special needs of Vietnam-era vets · Help at home: Community programs · Holidays without your loved one</li>
+      <li><a href="/newsletter/2021-10/" style="color: var(--primary); font-weight: 600;">October 2021</a> · Is Medicare Advantage the best choice? · Depression after a scary diagnosis · Too many pills: When less is more</li>
+      <li><a href="/newsletter/2021-09/" style="color: var(--primary); font-weight: 600;">September 2021</a> · Not all socks are created equal · Dealing with anxiety · Services at home: Medicare</li>
+      <li><a href="/newsletter/2021-08/" style="color: var(--primary); font-weight: 600;">August 2021</a> · Learning to forgive yourself · What is a daily money manager? · The decision to stop dialysis</li>
+      <li><a href="/newsletter/2021-07/" style="color: var(--primary); font-weight: 600;">July 2021</a> · What’s involved in giving care? · What is a Medicaid spend down? · Bladder issues</li>
+      <li><a href="/newsletter/2021-06/" style="color: var(--primary); font-weight: 600;">June 2021</a> · Signs of financial abuse · Giving &quot;awesome&quot; new meaning · Medical management without dialysis</li>
+      <li><a href="/newsletter/2021-05/" style="color: var(--primary); font-weight: 600;">May 2021</a> · Transitioning from curative care · Managing arthritis pain · How to get durable power of attorney</li>
+      <li><a href="/newsletter/2021-04/" style="color: var(--primary); font-weight: 600;">April 2021</a> · Coping with vision loss · What is &quot;cremation authorization&quot;? · Time for smart monitoring?</li>
+      <li><a href="/newsletter/2021-03/" style="color: var(--primary); font-weight: 600;">March 2021</a> · Maximizing your resources · When kidneys fail: Dialysis? · How to read an Explanation of Benefits</li>
+      <li><a href="/newsletter/2021-02/" style="color: var(--primary); font-weight: 600;">February 2021</a> · &quot;For better or for worse …&quot; · Dementia communication: Speaking · Age-related macular degeneration</li>
+      <li><a href="/newsletter/2021-01/" style="color: var(--primary); font-weight: 600;">January 2021</a> · A robo-pet for companionship? · Slowing the progression of glaucoma · Problems with hygiene</li>
+    </ul>
+    </details>
+    <details style="border-top: 1px solid rgba(30,42,68,.12); padding: 12px 0;">
+      <summary style="cursor: pointer; font-weight: 700; font-size: 1.1rem;">2020 <span style="color: var(--text-light); font-weight: 400; font-size: 0.9rem;">· 12 issues</span></summary>
+    <ul style="list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px;">
+      <li><a href="/newsletter/2020-12/" style="color: var(--primary); font-weight: 600;">December 2020</a> · &quot;Should we delay that procedure?&quot; · Leaving a legacy with StoryCorps · Montessori for people with dementia</li>
+      <li><a href="/newsletter/2020-11/" style="color: var(--primary); font-weight: 600;">November 2020</a> · Dementia and communication: Listening · Video chatting for the &quot;tech challenged&quot; · &quot;Should we bring Dad home?&quot;</li>
+      <li><a href="/newsletter/2020-10/" style="color: var(--primary); font-weight: 600;">October 2020</a> · Health risks of Korean War vets · Supporting a person with arthritis · When you can&#39;t hold a funeral</li>
+      <li><a href="/newsletter/2020-09/" style="color: var(--primary); font-weight: 600;">September 2020</a> · What is &quot;mindfulness,&quot; anyway? · Nonverbal signs of pain · BPH: Weighing surgical options</li>
+      <li><a href="/newsletter/2020-08/" style="color: var(--primary); font-weight: 600;">August 2020</a> · Repetitive questions · Caregiving as a team · &quot;But I wasn&#39;t there when she died&quot;</li>
+      <li><a href="/newsletter/2020-07/" style="color: var(--primary); font-weight: 600;">July 2020</a> · The importance of staying connected · What&#39;s in an Alzheimer&#39;s test? · Osteoporosis: What you can do</li>
+      <li><a href="/newsletter/2020-06/" style="color: var(--primary); font-weight: 600;">June 2020</a> · Coronavirus scams · Is twice a night too much? · Cooling down to make a decision</li>
+      <li><a href="/newsletter/2020-05/" style="color: var(--primary); font-weight: 600;">May 2020</a> · When broccoli is bad for you · Avoiding regret · Signs of osteoporosis</li>
+      <li><a href="/newsletter/2020-04/" style="color: var(--primary); font-weight: 600;">April 2020</a> · Doctors and advance directives · Return to a good night&#39;s sleep · Hallucinations in later life</li>
+      <li><a href="/newsletter/2020-03/" style="color: var(--primary); font-weight: 600;">March 2020</a> · Are generic drugs inferior? · When Dad &quot;saws logs&quot; all night · Are you pushing against reality?</li>
+      <li><a href="/newsletter/2020-02/" style="color: var(--primary); font-weight: 600;">February 2020</a> · Early signs of heart failure · The myth of self-reliance · Dad can&#39;t brush his teeth</li>
+      <li><a href="/newsletter/2020-01/" style="color: var(--primary); font-weight: 600;">January 2020</a> · Adding meaning to your life · Immediately after a death · What is a &quot;CCRC?&quot;</li>
+    </ul>
+    </details>
+    <details style="border-top: 1px solid rgba(30,42,68,.12); padding: 12px 0;">
+      <summary style="cursor: pointer; font-weight: 700; font-size: 1.1rem;">2019 <span style="color: var(--text-light); font-weight: 400; font-size: 0.9rem;">· 11 issues</span></summary>
+    <ul style="list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px;">
+      <li><a href="/newsletter/2019-12/" style="color: var(--primary); font-weight: 600;">December 2019</a> · What is a speech therapist? · Visiting in the digital age · Overcoming sadness</li>
+      <li><a href="/newsletter/2019-11/" style="color: var(--primary); font-weight: 600;">November 2019</a> · Too much gratitude? · Diet and Parkinson&#39;s · Talking about brain health</li>
+      <li><a href="/newsletter/2019-10/" style="color: var(--primary); font-weight: 600;">October 2019</a> · Lessons from theater improv · What is a physical therapist? · Emotions following a stroke</li>
+      <li><a href="/newsletter/2019-08/" style="color: var(--primary); font-weight: 600;">August 2019</a> · Genetic testing for Alzheimer&#39;s · When caregiving ends - Part 1 · How Parkinson&#39;s affects communication</li>
+      <li><a href="/newsletter/2019-07/" style="color: var(--primary); font-weight: 600;">July 2019</a> · &quot;Lie to my mom?&quot; · Bad news · Personal emergency response systems</li>
+      <li><a href="/newsletter/2019-06/" style="color: var(--primary); font-weight: 600;">June 2019</a> · Getting out of the mental spin cycle · Communicating with aphasia · Common elder scams</li>
+      <li><a href="/newsletter/2019-05/" style="color: var(--primary); font-weight: 600;">May 2019</a> · When language falls apart · What is an occupational therapist? · Using distraction in dementia care</li>
+      <li><a href="/newsletter/2019-04/" style="color: var(--primary); font-weight: 600;">April 2019</a> · Keeping your marbles: reducing dementia risk · Fighting Parkinson&#39;s with exercise · &quot;Spiritual&quot; advance directive</li>
+      <li><a href="/newsletter/2019-03/" style="color: var(--primary); font-weight: 600;">March 2019</a> · Smartwatches for seniors · Dementia: safety and independence · Managing chronic pain</li>
+      <li><a href="/newsletter/2019-02/" style="color: var(--primary); font-weight: 600;">February 2019</a> · Addressing fatigue in heart failure · Setting limits: saying &quot;no&quot; nicely · Age-friendly kitchen</li>
+      <li><a href="/newsletter/2019-01/" style="color: var(--primary); font-weight: 600;">January 2019</a> · 2019 Medicare improvements · Preparing for a safe return · Signature strength: calm</li>
+    </ul>
+    </details>
+    <details style="border-top: 1px solid rgba(30,42,68,.12); padding: 12px 0;">
+      <summary style="cursor: pointer; font-weight: 700; font-size: 1.1rem;">2018 <span style="color: var(--text-light); font-weight: 400; font-size: 0.9rem;">· 11 issues</span></summary>
+    <ul style="list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px;">
+      <li><a href="/newsletter/2018-12/" style="color: var(--primary); font-weight: 600;">December 2018</a> · Gifts for older adults · How to discourage wandering · A new year reflection</li>
+      <li><a href="/newsletter/2018-11/" style="color: var(--primary); font-weight: 600;">November 2018</a> · Late-life veterans&#39; issues · Savoring good experiences · Exercise and COPD: an oxymoron?</li>
+      <li><a href="/newsletter/2018-10/" style="color: var(--primary); font-weight: 600;">October 2018</a> · Preparing for Cold and Flu Season · Signature Strength: Courage · When your parent drinks too much</li>
+      <li><a href="/newsletter/2018-09/" style="color: var(--primary); font-weight: 600;">September 2018</a> · Signature Strength: Wisdom · Preparing for joint replacement · Does Mom have a drinking problem?</li>
+      <li><a href="/newsletter/2018-08/" style="color: var(--primary); font-weight: 600;">August 2018</a> · When you need an energy boost · Safe traveling for older adults · The obstacles of pride and privacy</li>
+      <li><a href="/newsletter/2018-07/" style="color: var(--primary); font-weight: 600;">July 2018</a> · Before you quit your job · The obstacles of cost and control · Opioid addiction and serious illness</li>
+      <li><a href="/newsletter/2018-05/" style="color: var(--primary); font-weight: 600;">May 2018</a> · Mother&#39;s Day without Mom · Is a new Medicare card in the mailbox? · When your passenger has dementia</li>
+      <li><a href="/newsletter/2018-04/" style="color: var(--primary); font-weight: 600;">April 2018</a> · Memory loss and advance care planning · Phones for every disability · Advocating for a good night&#39;s sleep</li>
+      <li><a href="/newsletter/2018-03/" style="color: var(--primary); font-weight: 600;">March 2018</a> · Empathy: Can you have too much? · When family is paid for care · Is breathing difficult?</li>
+      <li><a href="/newsletter/2018-02/" style="color: var(--primary); font-weight: 600;">February 2018</a> · Walking out of the hospital · Write your cares away—carefully · Wheelchairs and your car</li>
+      <li><a href="/newsletter/2018-01/" style="color: var(--primary); font-weight: 600;">January 2018</a> · The role of humor in caregiving · Drug misuse · Signs of stroke or &quot;TIA&quot;</li>
+    </ul>
+    </details>
+    <details style="border-top: 1px solid rgba(30,42,68,.12); padding: 12px 0;">
+      <summary style="cursor: pointer; font-weight: 700; font-size: 1.1rem;">2017 <span style="color: var(--text-light); font-weight: 400; font-size: 0.9rem;">· 9 issues</span></summary>
+    <ul style="list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px;">
+      <li><a href="/newsletter/2017-12/" style="color: var(--primary); font-weight: 600;">December 2017</a> · Take a break: Options for respite · Cataract surgery very effective · Is a reverse mortgage appropriate?</li>
+      <li><a href="/newsletter/2017-11/" style="color: var(--primary); font-weight: 600;">November 2017</a> · Money: know the details · A clear mind in the hospital · Car gadgets and tips</li>
+      <li><a href="/newsletter/2017-10/" style="color: var(--primary); font-weight: 600;">October 2017</a> · Make the most of visiting · What is &quot;A-Fib&quot;? · Fire prevention at home</li>
+      <li><a href="/newsletter/2017-09/" style="color: var(--primary); font-weight: 600;">September 2017</a> · Caregiver loss: How well are you coping? · The ability to make health care decisions · Nail care</li>
+      <li><a href="/newsletter/2017-08/" style="color: var(--primary); font-weight: 600;">August 2017</a> · The caregiver-friendly car · Medicare&#39;s Triple Aim · Is heartburn a problem?</li>
+      <li><a href="/newsletter/2017-07/" style="color: var(--primary); font-weight: 600;">July 2017</a> · Curb your negative thinking · Beware rogue pharmacies · Is your bathroom &quot;senior-friendly&quot;?</li>
+      <li><a href="/newsletter/2017-06/" style="color: var(--primary); font-weight: 600;">June 2017</a> · Talking to your parents about money · Is it sepsis? · If the unexpected happens</li>
+      <li><a href="/newsletter/2017-03/" style="color: var(--primary); font-weight: 600;">March 2017</a> · Medical deductions · Managing anger as a family caregiver · Getting pneumonia while hospitalized</li>
+      <li><a href="/newsletter/2017-01/" style="color: var(--primary); font-weight: 600;">January 2017</a> · Helping resolutions stick · When the attorney shuts you out · Probiotics: The “good” bacteria</li>
+    </ul>
+    </details>
+    <details style="border-top: 1px solid rgba(30,42,68,.12); padding: 12px 0;">
+      <summary style="cursor: pointer; font-weight: 700; font-size: 1.1rem;">2016 <span style="color: var(--text-light); font-weight: 400; font-size: 0.9rem;">· 10 issues</span></summary>
+    <ul style="list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px;">
+      <li><a href="/newsletter/2016-12/" style="color: var(--primary); font-weight: 600;">December 2016</a> · Preparing for your siblings&#39; visit · Preventing and treating pneumonia · Medical equipment at home</li>
+      <li><a href="/newsletter/2016-10/" style="color: var(--primary); font-weight: 600;">October 2016</a> · What is a daily money manager? · It is flu season · A new perspective on stress</li>
+      <li><a href="/newsletter/2016-09/" style="color: var(--primary); font-weight: 600;">September 2016</a> · The importance of touch · How to report symptoms to the doctor · What is a bedsore?</li>
+      <li><a href="/newsletter/2016-08/" style="color: var(--primary); font-weight: 600;">August 2016</a> · Working with doctors long-distance · Complications of diabetes · Funeral logistics</li>
+      <li><a href="/newsletter/2016-07/" style="color: var(--primary); font-weight: 600;">July 2016</a> · Is your relative dehydrated? · Whose idea was this, anyway? · What Medicare does NOT cover</li>
+      <li><a href="/newsletter/2016-05/" style="color: var(--primary); font-weight: 600;">May 2016</a> · Considering a remodel? · Easing the disruption of travel · Changes in vision</li>
+      <li><a href="/newsletter/2016-04/" style="color: var(--primary); font-weight: 600;">April 2016</a> · Addressing loneliness · After cancer treatment · When should you make an advance directive?</li>
+      <li><a href="/newsletter/2016-03/" style="color: var(--primary); font-weight: 600;">March 2016</a> · Reducing the stress of procrastination · The treatment phase of cancer · What if you are paid to care for a relative?</li>
+      <li><a href="/newsletter/2016-02/" style="color: var(--primary); font-weight: 600;">February 2016</a> · Communicating long distance · Deciding about cancer treatment · Review medications before leaving the hospital</li>
+      <li><a href="/newsletter/2016-01/" style="color: var(--primary); font-weight: 600;">January 2016</a> · Coping with new situations · How cancer affects relationships · You&#39;re far away, and she&#39;s failing</li>
+    </ul>
+    </details>
+    <details style="border-top: 1px solid rgba(30,42,68,.12); padding: 12px 0;">
+      <summary style="cursor: pointer; font-weight: 700; font-size: 1.1rem;">2015 <span style="color: var(--text-light); font-weight: 400; font-size: 0.9rem;">· 11 issues</span></summary>
+    <ul style="list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px;">
+      <li><a href="/newsletter/2015-12/" style="color: var(--primary); font-weight: 600;">December 2015</a> · Red flags for COPD · Taking charge of medical records · The benefits of massage</li>
+      <li><a href="/newsletter/2015-11/" style="color: var(--primary); font-weight: 600;">November 2015</a> · Family caregivers of veterans · Keeping a gratitude journal · Preventing flare-ups of COPD</li>
+      <li><a href="/newsletter/2015-10/" style="color: var(--primary); font-weight: 600;">October 2015</a> · Is your parent&#39;s behavior embarrassing? · Technology for health and safety · What does &quot;prognosis&quot; mean?</li>
+      <li><a href="/newsletter/2015-09/" style="color: var(--primary); font-weight: 600;">September 2015</a> · Help prevent choking · The emotional side of cancer · Tracking needs from a distance</li>
+      <li><a href="/newsletter/2015-08/" style="color: var(--primary); font-weight: 600;">August 2015</a> · Living with purpose · Osteoarthritis and physical activity · What to do after a death</li>
+      <li><a href="/newsletter/2015-07/" style="color: var(--primary); font-weight: 600;">July 2015</a> · Understanding frailty · The &quot;Sandwich Generation&quot; · When Dad resists a walker</li>
+      <li><a href="/newsletter/2015-06/" style="color: var(--primary); font-weight: 600;">June 2015</a> · Addressing your stressors · The post-discharge appointment · When there is a cancer diagnosis</li>
+      <li><a href="/newsletter/2015-05/" style="color: var(--primary); font-weight: 600;">May 2015</a> · Denture care · What is an Aging Life Care™ Manager? · Living with uncertainty</li>
+      <li><a href="/newsletter/2015-04/" style="color: var(--primary); font-weight: 600;">April 2015</a> · Does the advance directive need updating? · Preventing dental disease · Removing &quot;junk stimulation&quot;</li>
+      <li><a href="/newsletter/2015-03/" style="color: var(--primary); font-weight: 600;">March 2015</a> · Cavities at this age? · Moving sooner is better than later · Tax breaks for family caregivers</li>
+      <li><a href="/newsletter/2015-01/" style="color: var(--primary); font-weight: 600;">January 2015</a> · Music and dementia care · Stress or burnout? · Talking about funeral plans</li>
+    </ul>
+    </details>
+    <details style="border-top: 1px solid rgba(30,42,68,.12); padding: 12px 0;">
+      <summary style="cursor: pointer; font-weight: 700; font-size: 1.1rem;">2014 <span style="color: var(--text-light); font-weight: 400; font-size: 0.9rem;">· 11 issues</span></summary>
+    <ul style="list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px;">
+      <li><a href="/newsletter/2014-12/" style="color: var(--primary); font-weight: 600;">December 2014</a> · &quot;Dignity of risk&quot; · Seniors having fun online · Start a safe walking routine</li>
+      <li><a href="/newsletter/2014-11/" style="color: var(--primary); font-weight: 600;">November 2014</a> · Gifts for those with memory loss · More than fatigue · Who will care for Fido?</li>
+      <li><a href="/newsletter/2014-10/" style="color: var(--primary); font-weight: 600;">October 2014</a> · Honoring the veterans in your life · Medicare rules about physical therapy · Unwanted odors</li>
+      <li><a href="/newsletter/2014-09/" style="color: var(--primary); font-weight: 600;">September 2014</a> · Is Dad taking his meds &quot;as directed?&quot; · Make lemonade. Really? · What about your special needs sibling?</li>
+      <li><a href="/newsletter/2014-08/" style="color: var(--primary); font-weight: 600;">August 2014</a> · Foot care for older adults · Hiring help yourself · When you feel more resentment than love</li>
+      <li><a href="/newsletter/2014-06/" style="color: var(--primary); font-weight: 600;">June 2014</a> · Explaining your needs to others · Should Dad move in? · When Mom worries about falling</li>
+      <li><a href="/newsletter/2014-05/" style="color: var(--primary); font-weight: 600;">May 2014</a> · Balance problems · Cleaning out the medicine cabinet · Take fifteen!</li>
+      <li><a href="/newsletter/2014-04/" style="color: var(--primary); font-weight: 600;">April 2014</a> · Can you find Mom&#39;s advance directive? · Helping the doctor help you · Visiting assisted living facilities</li>
+      <li><a href="/newsletter/2014-03/" style="color: var(--primary); font-weight: 600;">March 2014</a> · Insomnia in older adults · Talking about assisted living · Tax breaks for in-home care</li>
+      <li><a href="/newsletter/2014-02/" style="color: var(--primary); font-weight: 600;">February 2014</a> · Family grief in the face of dementia · Before you suggest assisted living · Subtle signs of a heart attack</li>
+      <li><a href="/newsletter/2014-01/" style="color: var(--primary); font-weight: 600;">January 2014</a> · Dementia Dogs · Long-distance caregiving · Researching health treatments online</li>
+    </ul>
+    </details>
+    <details style="border-top: 1px solid rgba(30,42,68,.12); padding: 12px 0;">
+      <summary style="cursor: pointer; font-weight: 700; font-size: 1.1rem;">2013 <span style="color: var(--text-light); font-weight: 400; font-size: 0.9rem;">· 11 issues</span></summary>
+    <ul style="list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px;">
+      <li><a href="/newsletter/2013-12/" style="color: var(--primary); font-weight: 600;">December 2013</a> · Constructive criticism: when to speak up · Gather important documents · Keeping blood pressure in check</li>
+      <li><a href="/newsletter/2013-11/" style="color: var(--primary); font-weight: 600;">November 2013</a> · Palliative care for seriously ill veterans · Cultivating gratitude when the going gets tough · When blood pressure goes untreated</li>
+      <li><a href="/newsletter/2013-10/" style="color: var(--primary); font-weight: 600;">October 2013</a> · Treating yourself as a friend · Repairing identity theft · What is high blood pressure?</li>
+      <li><a href="/newsletter/2013-09/" style="color: var(--primary); font-weight: 600;">September 2013</a> · Avoiding surgery on the wrong body part · Choosing an elder law attorney · When Mom is really mean</li>
+      <li><a href="/newsletter/2013-08/" style="color: var(--primary); font-weight: 600;">August 2013</a> · &quot;I can&#39;t get Dad to budge!&quot; · What to do with their stuff? · When to use &quot;urgent care&quot;?</li>
+      <li><a href="/newsletter/2013-07/" style="color: var(--primary); font-weight: 600;">July 2013</a> · Add a dose of laughter to your life · Preparing for a heat wave · Early detection of memory problems</li>
+      <li><a href="/newsletter/2013-06/" style="color: var(--primary); font-weight: 600;">June 2013</a> · Tips for vacationing without Mom · What is mild cognitive impairment? · When your relative has money questions</li>
+      <li><a href="/newsletter/2013-05/" style="color: var(--primary); font-weight: 600;">May 2013</a> · Is your relative at risk for a hip fracture? · Look ahead when downsizing · When the worrying won&#39;t stop</li>
+      <li><a href="/newsletter/2013-03/" style="color: var(--primary); font-weight: 600;">March 2013</a> · The importance of sleep · What to do if your loved one is depressed · When several relatives cover expenses</li>
+      <li><a href="/newsletter/2013-02/" style="color: var(--primary); font-weight: 600;">February 2013</a> · Getting paid to care for Mom or Dad · What is a hospitalist? · When depression goes untreated</li>
+      <li><a href="/newsletter/2013-01/" style="color: var(--primary); font-weight: 600;">January 2013</a> · Family and Medical Leave · Is your loved one depressed? · What is palliative care?</li>
+    </ul>
+    </details>
+    <details style="border-top: 1px solid rgba(30,42,68,.12); padding: 12px 0;">
+      <summary style="cursor: pointer; font-weight: 700; font-size: 1.1rem;">2012 <span style="color: var(--text-light); font-weight: 400; font-size: 0.9rem;">· 8 issues</span></summary>
+    <ul style="list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px;">
+      <li><a href="/newsletter/2012-08/" style="color: var(--primary); font-weight: 600;">August 2012</a> · Dressing your relative for incontinence · Benefits of memory care · When parents need financial help</li>
+      <li><a href="/newsletter/2012-07/" style="color: var(--primary); font-weight: 600;">July 2012</a> · How to beat &quot;decision fatigue&quot; · Safe disposal of &quot;sharps&quot; · What is &quot;assisted living&quot;?</li>
+      <li><a href="/newsletter/2012-06/" style="color: var(--primary); font-weight: 600;">June 2012</a> · Five keys to stress management · Incontinence of the bowels · When should you choose a skilled nursing facility?</li>
+      <li><a href="/newsletter/2012-05/" style="color: var(--primary); font-weight: 600;">May 2012</a> · Engaging activities for persons with dementia · Common misconceptions about hospice · When you gotta go, you gotta go</li>
+      <li><a href="/newsletter/2012-04/" style="color: var(--primary); font-weight: 600;">April 2012</a> · If you are selected to be &quot;power of attorney for health care&quot; · Putting yourself in positive perspective · What does &quot;generic&quot; really mean?</li>
+      <li><a href="/newsletter/2012-03/" style="color: var(--primary); font-weight: 600;">March 2012</a> · 2011 tax breaks for family caregivers · Dealing with criticism · Frequent infections in persons with dementia</li>
+      <li><a href="/newsletter/2012-02/" style="color: var(--primary); font-weight: 600;">February 2012</a> · If Dad wants to remarry · Lessons from the seriously ill · Skin care and aging</li>
+      <li><a href="/newsletter/2012-01/" style="color: var(--primary); font-weight: 600;">January 2012</a> · Choosing healthy ways to cope · Does Medicare pay for help at home? · How to find a good doctor</li>
+    </ul>
+    </details>
+    <details style="border-top: 1px solid rgba(30,42,68,.12); padding: 12px 0;">
+      <summary style="cursor: pointer; font-weight: 700; font-size: 1.1rem;">2011 <span style="color: var(--text-light); font-weight: 400; font-size: 0.9rem;">· 11 issues</span></summary>
+    <ul style="list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px;">
+      <li><a href="/newsletter/2011-12/" style="color: var(--primary); font-weight: 600;">December 2011</a> · Listening: The other half of the conversation · Talking with children about serious illness · Urinary tract infections: prevention tips</li>
+      <li><a href="/newsletter/2011-10/" style="color: var(--primary); font-weight: 600;">October 2011</a> · Benefits available to veterans · The importance of vaccines · Would having a dog help? A fish?</li>
+      <li><a href="/newsletter/2011-09/" style="color: var(--primary); font-weight: 600;">September 2011</a> · Seniors and crime · Caught in a cycle of negativity? · When should you take over Mom&#39;s checkbook?</li>
+      <li><a href="/newsletter/2011-08/" style="color: var(--primary); font-weight: 600;">August 2011</a> · Making the best use of your time off · Strategies to address urinary incontinence · When your loved one is depressed, suggest exercise</li>
+      <li><a href="/newsletter/2011-07/" style="color: var(--primary); font-weight: 600;">July 2011</a> · Accessing medical records · Recognizing elder abuse · Talking about urinary incontinence</li>
+      <li><a href="/newsletter/2011-06/" style="color: var(--primary); font-weight: 600;">June 2011</a> · Interrupt the stress cycle with deep breathing · Staying independent: the role of technology · What is &quot;elder abuse&quot;?</li>
+      <li><a href="/newsletter/2011-05/" style="color: var(--primary); font-weight: 600;">May 2011</a> · Cooking for caregivers · Preparing for the hospital · The value of nostalgia</li>
+      <li><a href="/newsletter/2011-04/" style="color: var(--primary); font-weight: 600;">April 2011</a> · How to choose a health care decision maker · Keeping your relative safe from fraud · The journey of late life</li>
+      <li><a href="/newsletter/2011-03/" style="color: var(--primary); font-weight: 600;">March 2011</a> · Coping with another person&#39;s pain · Is your family member a hoarder? · Tax breaks for family caregivers</li>
+      <li><a href="/newsletter/2011-02/" style="color: var(--primary); font-weight: 600;">February 2011</a> · Dad lost weight! · Family Caregiver Happiness Project · What is hoarding?</li>
+      <li><a href="/newsletter/2011-01/" style="color: var(--primary); font-weight: 600;">January 2011</a> · Sibling rivalry revisited · Tired of being the taxi? · What&#39;s new in Medicare</li>
+    </ul>
+    </details>
+    <details style="border-top: 1px solid rgba(30,42,68,.12); padding: 12px 0;">
+      <summary style="cursor: pointer; font-weight: 700; font-size: 1.1rem;">2010 <span style="color: var(--text-light); font-weight: 400; font-size: 0.9rem;">· 9 issues</span></summary>
+    <ul style="list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px;">
+      <li><a href="/newsletter/2010-12/" style="color: var(--primary); font-weight: 600;">December 2010</a> · Coping with the holiday blues · Alternatives to driving · Making the transition from hospital to home</li>
+      <li><a href="/newsletter/2010-11/" style="color: var(--primary); font-weight: 600;">November 2010</a> · Engage with Grace · Help Mom be a safer driver · Managing medications: Remembering to take medicines</li>
+      <li><a href="/newsletter/2010-10/" style="color: var(--primary); font-weight: 600;">October 2010</a> · Why Mom doesn&#39;t take her pills · Should Dad still be driving? · The four stages of hope</li>
+      <li><a href="/newsletter/2010-07/" style="color: var(--primary); font-weight: 600;">July 2010</a> · Could an adult day program be the answer? · How nutrition affects breathing · Travel tips when your loved one is disabled</li>
+      <li><a href="/newsletter/2010-06/" style="color: var(--primary); font-weight: 600;">June 2010</a> · Accessible national parks · Avoiding crises with COPD · Making the home safer</li>
+      <li><a href="/newsletter/2010-05/" style="color: var(--primary); font-weight: 600;">May 2010</a> · Flying with oxygen · Review of the CareFinder Assessment Tool · When is your loved one too isolated?</li>
+      <li><a href="/newsletter/2010-03/" style="color: var(--primary); font-weight: 600;">March 2010</a> · A clean home: Free services for women with cancer · Tax tips for family caregivers · Your changing role: Becoming a partner-in-care</li>
+      <li><a href="/newsletter/2010-02/" style="color: var(--primary); font-weight: 600;">February 2010</a> · How to beat &quot;cabin fever&quot; · Making treatment decisions · Staying calm: Proven relaxation techniques</li>
+      <li><a href="/newsletter/2010-01/" style="color: var(--primary); font-weight: 600;">January 2010</a> · Bathing and dementia · Can Mom live safely on her own? · Reducing salt in Dad&#39;s diet</li>
+    </ul>
+    </details>
+    <details style="border-top: 1px solid rgba(30,42,68,.12); padding: 12px 0;">
+      <summary style="cursor: pointer; font-weight: 700; font-size: 1.1rem;">2009 <span style="color: var(--text-light); font-weight: 400; font-size: 0.9rem;">· 11 issues</span></summary>
+    <ul style="list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px;">
+      <li><a href="/newsletter/2009-12/" style="color: var(--primary); font-weight: 600;">December 2009</a> · Practicing forgiveness · Making the most of family visits · When your loved one gets tired easily</li>
+      <li><a href="/newsletter/2009-11/" style="color: var(--primary); font-weight: 600;">November 2009</a> · Seeds of family resilience: Focus on rewards · Managing emotional outbursts · What is &quot;power of attorney&quot;?</li>
+      <li><a href="/newsletter/2009-10/" style="color: var(--primary); font-weight: 600;">October 2009</a> · Getting the most from doctor appointments · Cold weather safety tips for indoors · Saving money on meds</li>
+      <li><a href="/newsletter/2009-09/" style="color: var(--primary); font-weight: 600;">September 2009</a> · How do you know if your loved one is in pain? · Is caregiving hazardous to your health? · The healing power of music</li>
+      <li><a href="/newsletter/2009-08/" style="color: var(--primary); font-weight: 600;">August 2009</a> · If you have to go to the Emergency Room · Is it Alzheimer&#39;s disease? · The value of support groups</li>
+      <li><a href="/newsletter/2009-07/" style="color: var(--primary); font-weight: 600;">July 2009</a> · MyMedSchedule.com · Safety tips for summer · The healing power of volunteering</li>
+      <li><a href="/newsletter/2009-06/" style="color: var(--primary); font-weight: 600;">June 2009</a> · Caregiving with kids · Honoring Cancer Survivors Day: How to increase your odds of survival · Understanding the rhythm of a disease</li>
+      <li><a href="/newsletter/2009-04/" style="color: var(--primary); font-weight: 600;">April 2009</a> · Balance exercises, an important step in preventing falls · Have you completed an advance directive? · Letting others pitch in</li>
+      <li><a href="/newsletter/2009-03/" style="color: var(--primary); font-weight: 600;">March 2009</a> · Learning to accept help · Uncle Sam may have a tax break for you · When ice cream is better than salad</li>
+      <li><a href="/newsletter/2009-02/" style="color: var(--primary); font-weight: 600;">February 2009</a> · The healing power of a life review · Burn and fire safety · Caring for your marriage, also</li>
+      <li><a href="/newsletter/2009-01/" style="color: var(--primary); font-weight: 600;">January 2009</a> · Costs of caregiving: Sources of help · Overcoming resistance to exercise · The new year: A season of hope</li>
+    </ul>
+    </details>
+    
+  </div>
+</section>
+<!-- NEWSLETTER:ARCHIVE:END -->
+
+
 
 <section class="contact-section" style="background: var(--light);">
   <div class="section-inner" style="text-align: center; max-width: 600px;">
@@ -93,6 +414,7 @@
   </div>
 </section>
 
+<!-- NEWSLETTER:PAGE:END -->
 <footer class="site-footer">
   <div class="footer-inner">
     <div class="footer-brand">
