@@ -86,9 +86,12 @@
         <div class="form-group"><label for="nl-fn">First Name *</label><input id="nl-fn" name="first_name" type="text" maxlength="80" required autocomplete="given-name"></div>
         <div class="form-group"><label for="nl-em">Email *</label><input id="nl-em" name="email" type="email" maxlength="254" required autocomplete="email"></div>
       </div>
+      <div class="cf-turnstile" data-sitekey="0x4AAAAAAFACQEiBZ_OzuWvH" style="align-self: center;"></div>
       <button type="submit" class="btn btn-primary" style="align-self: center;">Subscribe</button>
       <p class="form-privacy">We send a confirmation email first. Your address is used for the newsletter and nothing else.</p>
     </form>
+    <!-- Cloudflare Turnstile: the "I'm a person" check the Team site requires since 2026-12-11 (bots were signing up strangers) -->
+    <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
   </div>
 </section>
 <!-- NEWSLETTER:SIGNUP:END -->
